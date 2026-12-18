@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> This repository is archived and no longer maintained. Wire's shared detekt rules moved to Kalium: [`kalium/detekt-rules`](https://github.com/wireapp/kalium/tree/develop/detekt-rules), loaded as `com.wire.kalium:detekt-rules` from an included build. See [Kalium ADR 0019](https://github.com/wireapp/kalium/blob/develop/docs/adr/0019-detekt-rules-in-kalium.md).
+> `EnforceTestCoreUIWaitRule` moved to each app's own rule set: [`wire-android/detekt-rules`](https://github.com/wireapp/wire-android/tree/develop/detekt-rules) and [`wire-prism/detekt-rules`](https://github.com/wireapp/wire-prism/tree/develop/detekt-rules).
+> Do not load `com.wire:detekt-rules` next to `com.wire.kalium:detekt-rules`. Both ship `com.wire.detekt.WireRuleSetProvider`, so only one of them runs.
+
 # Wire™
 
 [![Wire logo](https://github.com/wireapp/wire/blob/master/assets/header-small.png?raw=true)](https://wire.com/jobs/)
